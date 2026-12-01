@@ -1,0 +1,22 @@
+﻿DCSM RPL - Security Test Matrix
+
+Evidence note:
+This matrix consolidates previously observed test results.
+It is a retrospective record and not a new test execution.
+
+| ID | Test Scenario | Expected Result | Observed Result |
+|----|--------------|----------------|-----------------|
+| TC-01 | Wrong password | Authentication denied | PASS (previously observed) |
+| TC-02 | Invalid JWT | Request rejected | PASS (previously observed) |
+| TC-03 | Missing bearer token | Request rejected | PASS (previously observed) |
+| TC-04 | USER uploads SECRET | Access denied | PASS (previously observed) |
+| TC-05 | ADMIN uploads SECRET | Access allowed | PASS (previously observed) |
+| TC-06 | USER List with SECRET file | SECRET not visible | PASS (previously observed) |
+| TC-07 | USER direct Download SECRET | Access denied | PASS (previously observed) |
+
+Summary:
+7 previously observed security test scenarios passed.
+
+Evidence limitation:
+This file consolidates results previously observed during project testing.
+It does not replace original test output or screenshots where required.

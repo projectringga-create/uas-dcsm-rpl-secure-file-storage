@@ -1,0 +1,18 @@
+﻿DCSM RPL - Secure gRPC Client
+Login    : True - Login successful.
+Upload   : True - File uploaded successfully.
+Upload SHA256: 522d629be7962b6f05505b7909990d255c4b8ea0fcb175bc81e676263364c19c
+List     : ['.metadata.json', 'hardening_test.txt']
+Download : True - File downloaded successfully.
+Download SHA256: 522d629be7962b6f05505b7909990d255c4b8ea0fcb175bc81e676263364c19c
+Integrity       : True
+Delete   : True - File deleted successfully.
+
+Verification:
+- Upload and download SHA-256 values match.
+- File integrity check returned True.
+- File deletion returned success.
+
+Evidence note:
+This record archives the previously observed E2E test output.
+It is not a newly executed test.

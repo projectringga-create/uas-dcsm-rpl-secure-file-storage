@@ -1,0 +1,34 @@
+﻿DCSM RPL - Observability Verification
+
+Evidence reference:
+E15-audit-log.jsonl
+
+Observed audit events:
+- LOGIN: ALLOW
+- UPLOAD: ALLOW
+- LIST: ALLOW
+- DOWNLOAD: ALLOW (PUBLIC file)
+- DELETE: ALLOW
+- LOGIN: ALLOW (ADMIN)
+- UPLOAD: ALLOW (SECRET file)
+- LOGIN: ALLOW (USER)
+- DOWNLOAD: DENY (USER attempting to access SECRET)
+- DELETE: ALLOW (ADMIN cleanup)
+
+Verified JSON audit fields in observed records:
+- action
+- decision
+- reason
+- role
+- timestamp
+- user
+- filename and label where applicable
+
+Conclusion:
+Observed audit records are structured as JSON.
+The records capture activity, decision outcomes, reasons, user roles,
+timestamps, and file-related metadata where applicable.
+
+Source:
+Actual archived audit log E15.
+This verification summary is based on the previously inspected log.
