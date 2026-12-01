@@ -1,0 +1,10 @@
+﻿{"action": "LOGIN", "decision": "ALLOW", "reason": "Authentication successful", "role": "USER", "timestamp": "2026-11-29T12:14:21.717164Z", "user": "mahasiswa"}
+{"action": "UPLOAD", "decision": "ALLOW", "filename": "hardening_test.txt", "label": "PUBLIC", "reason": "File uploaded successfully", "role": "USER", "timestamp": "2026-11-29T12:14:21.726730Z", "user": "mahasiswa"}
+{"action": "LIST", "decision": "ALLOW", "reason": "Listed 2 readable file(s)", "role": "USER", "timestamp": "2026-11-29T12:14:21.731819Z", "user": "mahasiswa"}
+{"action": "DOWNLOAD", "decision": "ALLOW", "filename": "hardening_test.txt", "label": "PUBLIC", "reason": "Integrity verified", "role": "USER", "timestamp": "2026-11-29T12:14:21.736365Z", "user": "mahasiswa"}
+{"action": "DELETE", "decision": "ALLOW", "filename": "hardening_test.txt", "label": "PUBLIC", "reason": "File deleted successfully", "role": "USER", "timestamp": "2026-11-29T12:14:21.742288Z", "user": "mahasiswa"}
+{"action": "LOGIN", "decision": "ALLOW", "reason": "Authentication successful", "role": "ADMIN", "timestamp": "2026-11-29T12:20:27.615735Z", "user": "admin"}
+{"action": "UPLOAD", "decision": "ALLOW", "filename": "demo_secret.txt", "label": "SECRET", "reason": "File uploaded successfully", "role": "ADMIN", "timestamp": "2026-11-29T12:20:27.624951Z", "user": "admin"}
+{"action": "LOGIN", "decision": "ALLOW", "reason": "Authentication successful", "role": "USER", "timestamp": "2026-11-29T12:20:27.636644Z", "user": "mahasiswa"}
+{"action": "DOWNLOAD", "decision": "DENY", "filename": "demo_secret.txt", "label": "SECRET", "reason": "Security label policy denies reading this file", "role": "USER", "timestamp": "2026-11-29T12:20:27.648572Z", "user": "mahasiswa"}
+{"action": "DELETE", "decision": "ALLOW", "filename": "demo_secret.txt", "label": "SECRET", "reason": "File deleted successfully", "role": "ADMIN", "timestamp": "2026-11-29T12:20:27.662188Z", "user": "admin"}
